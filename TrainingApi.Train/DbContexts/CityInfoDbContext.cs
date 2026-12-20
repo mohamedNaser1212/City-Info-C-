@@ -1,0 +1,60 @@
+﻿using Microsoft.EntityFrameworkCore;
+using TrainingApi.Train.Entity;
+
+namespace TrainingApi.Train.DbContexts
+{
+    public class CityInfoDbContext:DbContext
+    {
+
+        public DbSet<City> Cities { get; set; } = null!;
+
+        public DbSet<PointOfInterest> PointOfInterests { get; set; } = null!;
+
+        public CityInfoDbContext(DbContextOptions<CityInfoDbContext> options) : base(options)
+        {
+        }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<City>().HasData(
+                 new City("New York City")
+                 {
+                     Id = 1,
+                     Description = "The one with that big park."
+                 },
+                 new City("Antwerp")
+                 {
+                     Id = 2,
+                     Description = "The one with the cathedral that was never really finished."
+                 },
+                 new City("Paris")
+                 {
+                     Id = 3,
+                     Description = "The one with that big tower."
+                 });
+
+            modelBuilder.Entity<PointOfInterest>().HasData(
+                new PointOfInterest("Central Park")
+                {
+                    Id = 1,
+                    CityId = 1,
+                    Description = "The most visited urban park in the United States."
+                },
+                new PointOfInterest("Empire State Building")
+                {
+                    Id = 2,
+                    CityId = 1,
+                    Description = "A 102-story skyscraper located in Midtown Manhattan."
+                },
+                 new PointOfInterest("Cathedral")
+                 {
+                     Id = 3,
+                     CityId = 2,
+                     Description = "A Gothic style cathedral, conceived by architects Jan and Pieter Appelmans."
+                 }
+                );
+
+            base.OnModelCreating(modelBuilder);
+        }
+    }
+}

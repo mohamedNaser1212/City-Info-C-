@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net_folders\\TrainingApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|d:\\.net_folders\\trainingapi\\trainingapi.train\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|solutionrelative:trainingapi.train\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|d:\\.net_folders\\trainingapi\\trainingapi.train\\services\\cityinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|solutionrelative:trainingapi.train\\services\\cityinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|d:\\.net_folders\\trainingapi\\trainingapi.train\\dbcontexts\\cityinfodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|solutionrelative:trainingapi.train\\dbcontexts\\cityinfodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|d:\\.net_folders\\trainingapi\\trainingapi.train\\services\\icityinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|solutionrelative:trainingapi.train\\services\\icityinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|d:\\.net_folders\\trainingapi\\trainingapi.train\\controllers\\models\\profiles\\cityprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|solutionrelative:trainingapi.train\\controllers\\models\\profiles\\cityprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|d:\\.net_folders\\trainingapi\\trainingapi.train\\controllers\\models\\citywithoutpointofinterest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|solutionrelative:trainingapi.train\\controllers\\models\\citywithoutpointofinterest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|d:\\.net_folders\\trainingapi\\trainingapi.train\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFAA1259-3AE6-345D-033C-E8C6DD231890}|TrainingApi.Train\\TrainingApi.Train.csproj|solutionrelative:trainingapi.train\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CityWithoutPointOfInterest.cs",
+              "DocumentMoniker": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Controllers\\Models\\CityWithoutPointOfInterest.cs",
+              "RelativeDocumentMoniker": "TrainingApi.Train\\Controllers\\Models\\CityWithoutPointOfInterest.cs",
+              "ToolTip": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Controllers\\Models\\CityWithoutPointOfInterest.cs",
+              "RelativeToolTip": "TrainingApi.Train\\Controllers\\Models\\CityWithoutPointOfInterest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:05:35.558Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Program.cs",
+              "RelativeDocumentMoniker": "TrainingApi.Train\\Program.cs",
+              "ToolTip": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Program.cs",
+              "RelativeToolTip": "TrainingApi.Train\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:02:57.21Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CityInfoDbContext.cs",
+              "DocumentMoniker": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\DbContexts\\CityInfoDbContext.cs",
+              "RelativeDocumentMoniker": "TrainingApi.Train\\DbContexts\\CityInfoDbContext.cs",
+              "ToolTip": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\DbContexts\\CityInfoDbContext.cs",
+              "RelativeToolTip": "TrainingApi.Train\\DbContexts\\CityInfoDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:00:07.285Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CityInfoRepository.cs",
+              "DocumentMoniker": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Services\\CityInfoRepository.cs",
+              "RelativeDocumentMoniker": "TrainingApi.Train\\Services\\CityInfoRepository.cs",
+              "ToolTip": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Services\\CityInfoRepository.cs",
+              "RelativeToolTip": "TrainingApi.Train\\Services\\CityInfoRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T10:59:32.452Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CityController.cs",
+              "DocumentMoniker": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Controllers\\CityController.cs",
+              "RelativeDocumentMoniker": "TrainingApi.Train\\Controllers\\CityController.cs",
+              "ToolTip": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Controllers\\CityController.cs",
+              "RelativeToolTip": "TrainingApi.Train\\Controllers\\CityController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA4wCAAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T10:56:50.525Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICityInfoRepository.cs",
+              "DocumentMoniker": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Services\\ICityInfoRepository.cs",
+              "RelativeDocumentMoniker": "TrainingApi.Train\\Services\\ICityInfoRepository.cs",
+              "ToolTip": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Services\\ICityInfoRepository.cs",
+              "RelativeToolTip": "TrainingApi.Train\\Services\\ICityInfoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T10:56:23.324Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CityProfile.cs",
+              "DocumentMoniker": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Controllers\\Models\\Profiles\\CityProfile.cs",
+              "RelativeDocumentMoniker": "TrainingApi.Train\\Controllers\\Models\\Profiles\\CityProfile.cs",
+              "ToolTip": "D:\\.net_folders\\TrainingApi\\TrainingApi.Train\\Controllers\\Models\\Profiles\\CityProfile.cs",
+              "RelativeToolTip": "TrainingApi.Train\\Controllers\\Models\\Profiles\\CityProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T10:50:51.453Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
