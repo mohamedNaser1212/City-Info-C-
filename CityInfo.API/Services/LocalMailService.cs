@@ -1,0 +1,22 @@
+﻿namespace CityInfo.API.Services
+{
+    public class LocalMailService : IMailService
+    {
+        private readonly string _mailTo = string.Empty;
+        private readonly string _mailFrom = string.Empty;
+
+        public LocalMailService(IConfiguration configuration)// to get a data from the appsettings.json file i need to inject the IConfiguration interface in the constructor of this class and then i can use it to get the data from the appsettings.json file
+        {
+            _mailTo = configuration["mailSettings:mailToAddress"];
+            _mailFrom = configuration["mailSettings:mailFromAddress"];
+        }
+
+
+        public void Send(string subject, string message)
+        {
+            Console.WriteLine($"Mail from {_mailFrom} to {_mailTo}, with {nameof(LocalMailService)}.");
+            Console.WriteLine($"Subject: {subject}");
+            Console.WriteLine($"Message: {message}");
+        }
+    }
+}

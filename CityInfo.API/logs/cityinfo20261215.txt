@@ -1,0 +1,255 @@
+2026-12-15 21:19:56.305 +02:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-12-15 21:19:56.425 +02:00 [DBG] Hosting starting
+2026-12-15 21:19:56.553 +02:00 [DBG] Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True}
+2026-12-15 21:19:56.558 +02:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-12-15 21:19:56.644 +02:00 [INF] Now listening on: https://localhost:7245
+2026-12-15 21:19:56.646 +02:00 [INF] Now listening on: http://localhost:5260
+2026-12-15 21:19:56.648 +02:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-12-15 21:19:56.649 +02:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-12-15 21:19:56.650 +02:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-12-15 21:19:56.652 +02:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-12-15 21:19:56.663 +02:00 [DBG] Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-12-15 21:19:56.666 +02:00 [DBG] Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-12-15 21:19:56.684 +02:00 [DBG] Executing API description provider 'JsonPatchOperationsArrayProvider' from assembly Microsoft.AspNetCore.Mvc.NewtonsoftJson v10.0.0.0.
+2026-12-15 21:19:56.782 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-15 21:19:56.786 +02:00 [INF] Hosting environment: Development
+2026-12-15 21:19:56.788 +02:00 [INF] Content root path: D:\.net_folders\CityInfo\CityInfo.API
+2026-12-15 21:19:56.789 +02:00 [DBG] Hosting started
+2026-12-15 21:20:04.566 +02:00 [DBG] Connection id "0HNQQS1M4D81Q" accepted.
+2026-12-15 21:20:04.570 +02:00 [DBG] Connection id "0HNQQS1M4D81Q" started.
+2026-12-15 21:20:04.613 +02:00 [DBG] Connection 0HNQQS1M4D81Q established using the following protocol: "Tls13"
+2026-12-15 21:20:04.660 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/api/city/1/pointsOfInterest - null null
+2026-12-15 21:20:04.695 +02:00 [DBG] 1 candidate(s) found for the request path '/api/city/1/pointsOfInterest'
+2026-12-15 21:20:04.697 +02:00 [DBG] Endpoint 'CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API)' with route pattern 'api/city/{cityId}/pointsOfInterest' is valid for the request path '/api/city/1/pointsOfInterest'
+2026-12-15 21:20:04.700 +02:00 [DBG] Request matched endpoint 'CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API)'
+2026-12-15 21:20:04.703 +02:00 [INF] Executing endpoint 'CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API)'
+2026-12-15 21:20:04.719 +02:00 [INF] Route matched with {action = "GetPointsOfInterest", controller = "PointOfInterest"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CityInfo.API.Controllers.Models.PointOfInterestDto]] GetPointsOfInterest(Int32) on controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API).
+2026-12-15 21:20:04.725 +02:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-12-15 21:20:04.728 +02:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-12-15 21:20:04.730 +02:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-12-15 21:20:04.732 +02:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-12-15 21:20:04.733 +02:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-12-15 21:20:04.736 +02:00 [DBG] Executing controller factory for controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API)
+2026-12-15 21:20:04.738 +02:00 [DBG] Executed controller factory for controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API)
+2026-12-15 21:20:04.745 +02:00 [DBG] Attempting to bind parameter 'cityId' of type 'System.Int32' ...
+2026-12-15 21:20:04.748 +02:00 [DBG] Attempting to bind parameter 'cityId' of type 'System.Int32' using the name 'cityId' in request data ...
+2026-12-15 21:20:04.750 +02:00 [DBG] Done attempting to bind parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:20:04.751 +02:00 [DBG] Done attempting to bind parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:20:04.753 +02:00 [DBG] Attempting to validate the bound parameter 'cityId' of type 'System.Int32' ...
+2026-12-15 21:20:04.755 +02:00 [DBG] Done attempting to validate the bound parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:20:04.760 +02:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-12-15 21:20:04.764 +02:00 [DBG] No information found on request to perform content negotiation.
+2026-12-15 21:20:04.765 +02:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-12-15 21:20:04.766 +02:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-12-15 21:20:04.768 +02:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-12-15 21:20:04.769 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CityInfo.API.Controllers.Models.PointOfInterestDto, CityInfo.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-15 21:20:04.861 +02:00 [INF] Executed action CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API) in 124.4686ms
+2026-12-15 21:20:04.863 +02:00 [INF] Executed endpoint 'CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API)'
+2026-12-15 21:20:04.866 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/api/city/1/pointsOfInterest - 200 202 application/json; charset=utf-8 215.3411ms
+2026-12-15 21:20:18.807 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/api/city/1/pointsOfInterest - null null
+2026-12-15 21:20:18.813 +02:00 [DBG] 1 candidate(s) found for the request path '/api/city/1/pointsOfInterest'
+2026-12-15 21:20:18.815 +02:00 [DBG] Endpoint 'CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API)' with route pattern 'api/city/{cityId}/pointsOfInterest' is valid for the request path '/api/city/1/pointsOfInterest'
+2026-12-15 21:20:18.817 +02:00 [DBG] Request matched endpoint 'CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API)'
+2026-12-15 21:20:18.819 +02:00 [INF] Executing endpoint 'CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API)'
+2026-12-15 21:20:18.824 +02:00 [INF] Route matched with {action = "GetPointsOfInterest", controller = "PointOfInterest"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CityInfo.API.Controllers.Models.PointOfInterestDto]] GetPointsOfInterest(Int32) on controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API).
+2026-12-15 21:20:18.828 +02:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-12-15 21:20:18.830 +02:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-12-15 21:20:18.832 +02:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-12-15 21:20:18.834 +02:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-12-15 21:20:18.836 +02:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-12-15 21:20:18.838 +02:00 [DBG] Executing controller factory for controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API)
+2026-12-15 21:20:18.841 +02:00 [DBG] Executed controller factory for controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API)
+2026-12-15 21:20:18.843 +02:00 [DBG] Attempting to bind parameter 'cityId' of type 'System.Int32' ...
+2026-12-15 21:20:18.845 +02:00 [DBG] Attempting to bind parameter 'cityId' of type 'System.Int32' using the name 'cityId' in request data ...
+2026-12-15 21:20:18.848 +02:00 [DBG] Done attempting to bind parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:20:18.849 +02:00 [DBG] Done attempting to bind parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:20:18.851 +02:00 [DBG] Attempting to validate the bound parameter 'cityId' of type 'System.Int32' ...
+2026-12-15 21:20:18.853 +02:00 [DBG] Done attempting to validate the bound parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:20:18.888 +02:00 [FTL] Exception while getting points of interest for city with id 1.
+2026-12-15 21:20:18.891 +02:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-12-15 21:20:18.895 +02:00 [DBG] No information found on request to perform content negotiation.
+2026-12-15 21:20:18.896 +02:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-12-15 21:20:18.897 +02:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-12-15 21:20:18.898 +02:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter' and content type 'text/plain' to write the response.
+2026-12-15 21:20:18.899 +02:00 [INF] Executing ObjectResult, writing value of type 'System.String'.
+2026-12-15 21:20:18.901 +02:00 [INF] Executed action CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API) in 63.1323ms
+2026-12-15 21:20:18.902 +02:00 [INF] Executed endpoint 'CityInfo.API.Controllers.PointOfInterestController.GetPointsOfInterest (CityInfo.API)'
+2026-12-15 21:20:18.903 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/api/city/1/pointsOfInterest - 500 null text/plain; charset=utf-8 96.4753ms
+2026-12-15 21:27:07.777 +02:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-12-15 21:27:07.910 +02:00 [DBG] Hosting starting
+2026-12-15 21:27:08.021 +02:00 [DBG] Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True}
+2026-12-15 21:27:08.026 +02:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-12-15 21:27:08.086 +02:00 [INF] Now listening on: https://localhost:7245
+2026-12-15 21:27:08.087 +02:00 [INF] Now listening on: http://localhost:5260
+2026-12-15 21:27:08.088 +02:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-12-15 21:27:08.089 +02:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-12-15 21:27:08.090 +02:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-12-15 21:27:08.091 +02:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-12-15 21:27:08.098 +02:00 [DBG] Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-12-15 21:27:08.100 +02:00 [DBG] Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-12-15 21:27:08.115 +02:00 [DBG] Executing API description provider 'JsonPatchOperationsArrayProvider' from assembly Microsoft.AspNetCore.Mvc.NewtonsoftJson v10.0.0.0.
+2026-12-15 21:27:08.187 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-15 21:27:08.189 +02:00 [INF] Hosting environment: Development
+2026-12-15 21:27:08.191 +02:00 [INF] Content root path: D:\.net_folders\CityInfo\CityInfo.API
+2026-12-15 21:27:08.193 +02:00 [DBG] Hosting started
+2026-12-15 21:27:10.216 +02:00 [DBG] Connection id "0HNQQS5KVNG3Q" accepted.
+2026-12-15 21:27:10.223 +02:00 [DBG] Connection id "0HNQQS5KVNG3Q" started.
+2026-12-15 21:27:10.285 +02:00 [DBG] Connection 0HNQQS5KVNG3Q established using the following protocol: "Tls13"
+2026-12-15 21:27:10.350 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/index.html - null null
+2026-12-15 21:27:10.495 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/index.html - 304 null null 156.2795ms
+2026-12-15 21:27:10.528 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/index.css - null null
+2026-12-15 21:27:10.554 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-15 21:27:10.528 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/swagger-ui-bundle.js - null null
+2026-12-15 21:27:10.528 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/swagger-ui.css - null null
+2026-12-15 21:27:10.528 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/index.js - null null
+2026-12-15 21:27:10.555 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-15 21:27:10.558 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/_vs/browserLink - null null
+2026-12-15 21:27:10.575 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/index.css - 304 null null 47.8522ms
+2026-12-15 21:27:10.576 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/swagger-ui-standalone-preset.js - 304 null null 47.7405ms
+2026-12-15 21:27:10.589 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/swagger-ui-bundle.js - 304 null null 61.5812ms
+2026-12-15 21:27:10.584 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/swagger-ui.css - 304 null null 56.3555ms
+2026-12-15 21:27:10.587 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/index.js - 304 null null 59.5685ms
+2026-12-15 21:27:10.653 +02:00 [DBG] No candidates found for the request path '/_framework/aspnetcore-browser-refresh.js'
+2026-12-15 21:27:10.656 +02:00 [DBG] Request did not match any endpoints
+2026-12-15 21:27:10.659 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/_framework/aspnetcore-browser-refresh.js - 404 0 null 103.8034ms
+2026-12-15 21:27:10.664 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7245/_framework/aspnetcore-browser-refresh.js, Response status code: 404
+2026-12-15 21:27:10.666 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/_vs/browserLink - 200 null text/javascript; charset=UTF-8 109.9314ms
+2026-12-15 21:27:10.712 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/v1/swagger.json - null null
+2026-12-15 21:27:10.732 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.9255ms
+2026-12-15 21:27:16.985 +02:00 [INF] Request starting HTTP/2 DELETE https://localhost:7245/api/city/1/pointsOfInterest/DeletePoint/1 - null null
+2026-12-15 21:27:16.999 +02:00 [DBG] 1 candidate(s) found for the request path '/api/city/1/pointsOfInterest/DeletePoint/1'
+2026-12-15 21:27:17.002 +02:00 [DBG] Endpoint 'CityInfo.API.Controllers.PointOfInterestController.DeletePoint (CityInfo.API)' with route pattern 'api/city/{cityId}/pointsOfInterest/DeletePoint/{pointId}' is valid for the request path '/api/city/1/pointsOfInterest/DeletePoint/1'
+2026-12-15 21:27:17.004 +02:00 [DBG] Request matched endpoint 'CityInfo.API.Controllers.PointOfInterestController.DeletePoint (CityInfo.API)'
+2026-12-15 21:27:17.008 +02:00 [INF] Executing endpoint 'CityInfo.API.Controllers.PointOfInterestController.DeletePoint (CityInfo.API)'
+2026-12-15 21:27:17.032 +02:00 [INF] Route matched with {action = "DeletePoint", controller = "PointOfInterest"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult DeletePoint(Int32, Int32) on controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API).
+2026-12-15 21:27:17.040 +02:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-12-15 21:27:17.043 +02:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-12-15 21:27:17.045 +02:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-12-15 21:27:17.048 +02:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-12-15 21:27:17.050 +02:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-12-15 21:27:17.054 +02:00 [DBG] Executing controller factory for controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API)
+2026-12-15 21:27:17.057 +02:00 [DBG] Executed controller factory for controller CityInfo.API.Controllers.PointOfInterestController (CityInfo.API)
+2026-12-15 21:27:17.066 +02:00 [DBG] Attempting to bind parameter 'cityId' of type 'System.Int32' ...
+2026-12-15 21:27:17.071 +02:00 [DBG] Attempting to bind parameter 'cityId' of type 'System.Int32' using the name 'cityId' in request data ...
+2026-12-15 21:27:17.073 +02:00 [DBG] Done attempting to bind parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:27:17.074 +02:00 [DBG] Done attempting to bind parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:27:17.075 +02:00 [DBG] Attempting to validate the bound parameter 'cityId' of type 'System.Int32' ...
+2026-12-15 21:27:17.078 +02:00 [DBG] Done attempting to validate the bound parameter 'cityId' of type 'System.Int32'.
+2026-12-15 21:27:17.080 +02:00 [DBG] Attempting to bind parameter 'pointId' of type 'System.Int32' ...
+2026-12-15 21:27:17.081 +02:00 [DBG] Attempting to bind parameter 'pointId' of type 'System.Int32' using the name 'pointId' in request data ...
+2026-12-15 21:27:17.083 +02:00 [DBG] Done attempting to bind parameter 'pointId' of type 'System.Int32'.
+2026-12-15 21:27:17.084 +02:00 [DBG] Done attempting to bind parameter 'pointId' of type 'System.Int32'.
+2026-12-15 21:27:17.085 +02:00 [DBG] Attempting to validate the bound parameter 'pointId' of type 'System.Int32' ...
+2026-12-15 21:27:17.087 +02:00 [DBG] Done attempting to validate the bound parameter 'pointId' of type 'System.Int32'.
+2026-12-15 21:27:17.092 +02:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-12-15 21:27:17.096 +02:00 [INF] Executed action CityInfo.API.Controllers.PointOfInterestController.DeletePoint (CityInfo.API) in 41.5372ms
+2026-12-15 21:27:17.098 +02:00 [INF] Executed endpoint 'CityInfo.API.Controllers.PointOfInterestController.DeletePoint (CityInfo.API)'
+2026-12-15 21:27:17.099 +02:00 [INF] Request finished HTTP/2 DELETE https://localhost:7245/api/city/1/pointsOfInterest/DeletePoint/1 - 204 null null 113.8304ms
+2026-12-15 21:38:11.164 +02:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-12-15 21:38:11.265 +02:00 [DBG] Hosting starting
+2026-12-15 21:38:11.368 +02:00 [DBG] Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True}
+2026-12-15 21:38:11.372 +02:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-12-15 21:38:11.451 +02:00 [INF] Now listening on: https://localhost:7245
+2026-12-15 21:38:11.454 +02:00 [INF] Now listening on: http://localhost:5260
+2026-12-15 21:38:11.455 +02:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-12-15 21:38:11.457 +02:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-12-15 21:38:11.458 +02:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-12-15 21:38:11.459 +02:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-12-15 21:38:11.469 +02:00 [DBG] Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-12-15 21:38:11.471 +02:00 [DBG] Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-12-15 21:38:11.489 +02:00 [DBG] Executing API description provider 'JsonPatchOperationsArrayProvider' from assembly Microsoft.AspNetCore.Mvc.NewtonsoftJson v10.0.0.0.
+2026-12-15 21:38:11.560 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-15 21:38:11.561 +02:00 [INF] Hosting environment: Development
+2026-12-15 21:38:11.563 +02:00 [INF] Content root path: D:\.net_folders\CityInfo\CityInfo.API
+2026-12-15 21:38:11.564 +02:00 [DBG] Hosting started
+2026-12-15 21:38:13.285 +02:00 [DBG] Connection id "0HNQQSBQJ840G" accepted.
+2026-12-15 21:38:13.289 +02:00 [DBG] Connection id "0HNQQSBQJ840G" started.
+2026-12-15 21:38:13.357 +02:00 [DBG] Connection 0HNQQSBQJ840G established using the following protocol: "Tls13"
+2026-12-15 21:38:13.430 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/index.html - null null
+2026-12-15 21:38:13.560 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/index.html - 304 null null 144.6ms
+2026-12-15 21:38:13.592 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/swagger-ui.css - null null
+2026-12-15 21:38:13.593 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-15 21:38:13.593 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/swagger-ui-bundle.js - null null
+2026-12-15 21:38:13.592 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/index.css - null null
+2026-12-15 21:38:13.593 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/index.js - null null
+2026-12-15 21:38:13.595 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/_framework/aspnetcore-browser-refresh.js - null null
+2026-12-15 21:38:13.614 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/swagger-ui-standalone-preset.js - 304 null null 20.6447ms
+2026-12-15 21:38:13.614 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/index.css - 304 null null 21.2796ms
+2026-12-15 21:38:13.614 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/swagger-ui.css - 304 null null 21.4426ms
+2026-12-15 21:38:13.597 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/_vs/browserLink - null null
+2026-12-15 21:38:13.620 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/index.js - 304 null null 27.0521ms
+2026-12-15 21:38:13.624 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/swagger-ui-bundle.js - 304 null null 31.5582ms
+2026-12-15 21:38:13.656 +02:00 [DBG] No candidates found for the request path '/_framework/aspnetcore-browser-refresh.js'
+2026-12-15 21:38:13.659 +02:00 [DBG] Request did not match any endpoints
+2026-12-15 21:38:13.662 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/_framework/aspnetcore-browser-refresh.js - 404 0 null 67.0212ms
+2026-12-15 21:38:13.668 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7245/_framework/aspnetcore-browser-refresh.js, Response status code: 404
+2026-12-15 21:38:13.684 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/_vs/browserLink - 200 null text/javascript; charset=UTF-8 87.7136ms
+2026-12-15 21:38:13.710 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/swagger/v1/swagger.json - null null
+2026-12-15 21:38:13.735 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.2173ms
+2026-12-15 21:38:16.487 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/api/Cities - null null
+2026-12-15 21:38:16.496 +02:00 [DBG] 1 candidate(s) found for the request path '/api/Cities'
+2026-12-15 21:38:16.499 +02:00 [DBG] Endpoint 'CityInfo.API.Controllers.CitiesController.GetCities (CityInfo.API)' with route pattern 'api/Cities' is valid for the request path '/api/Cities'
+2026-12-15 21:38:16.503 +02:00 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CitiesController.GetCities (CityInfo.API)'
+2026-12-15 21:38:16.506 +02:00 [INF] Executing endpoint 'CityInfo.API.Controllers.CitiesController.GetCities (CityInfo.API)'
+2026-12-15 21:38:16.524 +02:00 [INF] Route matched with {action = "GetCities", controller = "Cities"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CityInfo.API.Controllers.Models.CityDto]] GetCities() on controller CityInfo.API.Controllers.CitiesController (CityInfo.API).
+2026-12-15 21:38:16.534 +02:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-12-15 21:38:16.536 +02:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-12-15 21:38:16.539 +02:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-12-15 21:38:16.541 +02:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-12-15 21:38:16.543 +02:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-12-15 21:38:16.547 +02:00 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CitiesController (CityInfo.API)
+2026-12-15 21:38:16.551 +02:00 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CitiesController (CityInfo.API)
+2026-12-15 21:38:16.556 +02:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-12-15 21:38:16.560 +02:00 [DBG] No information found on request to perform content negotiation.
+2026-12-15 21:38:16.562 +02:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-12-15 21:38:16.562 +02:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-12-15 21:38:16.564 +02:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-12-15 21:38:16.565 +02:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[CityInfo.API.Controllers.Models.CityDto, CityInfo.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-12-15 21:38:16.640 +02:00 [INF] Executed action CityInfo.API.Controllers.CitiesController.GetCities (CityInfo.API) in 92.7907ms
+2026-12-15 21:38:16.643 +02:00 [INF] Executed endpoint 'CityInfo.API.Controllers.CitiesController.GetCities (CityInfo.API)'
+2026-12-15 21:38:16.644 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/api/Cities - 200 969 application/json; charset=utf-8 157.2269ms
+2026-12-15 21:38:24.440 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7245/api/Cities/1 - null null
+2026-12-15 21:38:24.447 +02:00 [DBG] 1 candidate(s) found for the request path '/api/Cities/1'
+2026-12-15 21:38:24.450 +02:00 [DBG] Endpoint 'CityInfo.API.Controllers.CitiesController.GetSingleCities (CityInfo.API)' with route pattern 'api/Cities/{id}' is valid for the request path '/api/Cities/1'
+2026-12-15 21:38:24.453 +02:00 [DBG] Request matched endpoint 'CityInfo.API.Controllers.CitiesController.GetSingleCities (CityInfo.API)'
+2026-12-15 21:38:24.456 +02:00 [INF] Executing endpoint 'CityInfo.API.Controllers.CitiesController.GetSingleCities (CityInfo.API)'
+2026-12-15 21:38:24.468 +02:00 [INF] Route matched with {action = "GetSingleCities", controller = "Cities"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[CityInfo.API.Controllers.Models.CityDto] GetSingleCities(Int32) on controller CityInfo.API.Controllers.CitiesController (CityInfo.API).
+2026-12-15 21:38:24.471 +02:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-12-15 21:38:24.473 +02:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-12-15 21:38:24.477 +02:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-12-15 21:38:24.480 +02:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-12-15 21:38:24.482 +02:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-12-15 21:38:24.484 +02:00 [DBG] Executing controller factory for controller CityInfo.API.Controllers.CitiesController (CityInfo.API)
+2026-12-15 21:38:24.486 +02:00 [DBG] Executed controller factory for controller CityInfo.API.Controllers.CitiesController (CityInfo.API)
+2026-12-15 21:38:24.492 +02:00 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' ...
+2026-12-15 21:38:24.495 +02:00 [DBG] Attempting to bind parameter 'id' of type 'System.Int32' using the name 'id' in request data ...
+2026-12-15 21:38:24.498 +02:00 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-12-15 21:38:24.500 +02:00 [DBG] Done attempting to bind parameter 'id' of type 'System.Int32'.
+2026-12-15 21:38:24.502 +02:00 [DBG] Attempting to validate the bound parameter 'id' of type 'System.Int32' ...
+2026-12-15 21:38:24.506 +02:00 [DBG] Done attempting to validate the bound parameter 'id' of type 'System.Int32'.
+2026-12-15 21:38:24.510 +02:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.XmlDataContractSerializerOutputFormatter"]
+2026-12-15 21:38:24.514 +02:00 [DBG] No information found on request to perform content negotiation.
+2026-12-15 21:38:24.515 +02:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-12-15 21:38:24.516 +02:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-12-15 21:38:24.517 +02:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.NewtonsoftJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-12-15 21:38:24.518 +02:00 [INF] Executing OkObjectResult, writing value of type 'CityInfo.API.Controllers.Models.CityDto'.
+2026-12-15 21:38:24.520 +02:00 [INF] Executed action CityInfo.API.Controllers.CitiesController.GetSingleCities (CityInfo.API) in 36.0966ms
+2026-12-15 21:38:24.521 +02:00 [INF] Executed endpoint 'CityInfo.API.Controllers.CitiesController.GetSingleCities (CityInfo.API)'
+2026-12-15 21:38:24.523 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7245/api/Cities/1 - 200 321 application/json; charset=utf-8 82.4325ms
+2026-12-15 21:46:03.575 +02:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-12-15 21:46:03.700 +02:00 [DBG] Hosting starting
+2026-12-15 21:46:03.821 +02:00 [DBG] Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True}
+2026-12-15 21:46:03.829 +02:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-12-15 21:46:03.898 +02:00 [INF] Now listening on: https://localhost:7245
+2026-12-15 21:46:03.900 +02:00 [INF] Now listening on: http://localhost:5260
+2026-12-15 21:46:03.901 +02:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2026-12-15 21:46:03.902 +02:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-12-15 21:46:03.903 +02:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-12-15 21:46:03.904 +02:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-12-15 21:46:03.911 +02:00 [DBG] Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-12-15 21:46:03.913 +02:00 [DBG] Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v10.0.0.0.
+2026-12-15 21:46:03.926 +02:00 [DBG] Executing API description provider 'JsonPatchOperationsArrayProvider' from assembly Microsoft.AspNetCore.Mvc.NewtonsoftJson v10.0.0.0.
+2026-12-15 21:46:04.008 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-15 21:46:04.009 +02:00 [INF] Hosting environment: Development
+2026-12-15 21:46:04.010 +02:00 [INF] Content root path: D:\.net_folders\CityInfo\CityInfo.API
+2026-12-15 21:46:04.011 +02:00 [DBG] Hosting started
