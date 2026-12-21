@@ -1,4 +1,5 @@
-﻿using CityInfo.API.DbContexts;
+﻿using System.ComponentModel;
+using CityInfo.API.DbContexts;
 using CityInfo.API.Entities;
 using Microsoft.EntityFrameworkCore;
 
@@ -17,6 +18,35 @@ namespace CityInfo.API.Services
         {
             return await _context.Cities.OrderBy(city => city.Name).ToListAsync();
 
+        }
+        public async Task<(IEnumerable<City>, PaginationMetaData)> GetCitiesAsync(
+            string? name,
+            string? searchQuery,
+            int pageSize,
+            int pageNumber
+        )
+        {
+            IQueryable<City> collection = _context.Cities as IQueryable<City>;
+            if (!string.IsNullOrWhiteSpace(name))
+            {
+                name = name!.Trim();
+                collection = collection.Where(c => c.Name == name);
+            }
+            if (!string.IsNullOrWhiteSpace(searchQuery))
+            {
+                searchQuery = searchQuery!.Trim();
+                collection = collection.Where(c => c.Name.Contains(searchQuery)
+                || (c.Description != null && c.Description.Contains(searchQuery)));
+            }
+
+            var totalItemCount = await collection.CountAsync();
+            var paginationMetaData = new PaginationMetaData(
+            totalItemCount, pageSize, pageNumber
+            );
+            var collectionToReturn = await collection.OrderBy(c => c.Name)
+            .Skip(pageSize * (pageNumber - 1)).Take(pageSize).ToListAsync();
+
+            return (collectionToReturn, paginationMetaData);
         }
 
         public async Task<City?> GetCityAsync(int cityId, bool includePointsOfInterest)
@@ -47,7 +77,8 @@ namespace CityInfo.API.Services
             return (await _context.SaveChangesAsync() >= 0);
         }
 
-        public async void DeletePointOfInterest(PointOfInterest pointOfInterest) {
+        public async void DeletePointOfInterest(PointOfInterest pointOfInterest)
+        {
 
             //var city =await  GetCityAsync(pointOfInterest.CityId,true);
 

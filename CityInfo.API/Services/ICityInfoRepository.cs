@@ -6,6 +6,8 @@ namespace CityInfo.API.Services
     {
 
         Task<IEnumerable<City>> GetCitiesAsync();
+       Task<(IEnumerable<City>,PaginationMetaData)>  GetCitiesAsync(string? name, string? searchQuery, int pageSize,
+            int pageNumber);
         Task<City?> GetCityAsync(int cityId, bool includePointsOfInterest);
         Task<IEnumerable<PointOfInterest>> GetPointsOfInterestForCityAsync(int cityId);
         Task<PointOfInterest?> GetPointOfInterestForCityAsync(int cityId, int pointOfInterestId);

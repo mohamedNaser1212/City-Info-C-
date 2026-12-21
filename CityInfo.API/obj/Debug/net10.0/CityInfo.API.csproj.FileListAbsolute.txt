@@ -229,5 +229,5 @@ D:\.net_folders\CityInfo\CityInfo.API\bin\Debug\net10.0\runtimes\osx-x64\native\
 D:\.net_folders\CityInfo\CityInfo.API\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
 D:\.net_folders\CityInfo\CityInfo.API\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
 D:\.net_folders\CityInfo\CityInfo.API\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
-D:\.net_folders\CityInfo\CityInfo.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 D:\.net_folders\CityInfo\CityInfo.API\bin\Debug\net10.0\AutoMapper.dll
+D:\.net_folders\CityInfo\CityInfo.API\obj\Debug\net10.0\CityInfo.API.sourcelink.json
